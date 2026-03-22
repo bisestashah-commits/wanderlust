@@ -10,6 +10,10 @@ const sampleListings = [
     price: 1500,
     location: "Malibu",
     country: "United States",
+    geometry: {
+      type: "Point",
+      coordinates: [-118.6833, 34.0195]
+    }
   },
   {
     title: "Modern Loft in Downtown",

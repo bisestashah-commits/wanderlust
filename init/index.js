@@ -18,7 +18,16 @@ async function main() {
 
 const initDB = async () => {
   await Listing.deleteMany({});
-  initData.data = initData.data.map((obj) =>({...obj, owner: "68d3b257a5ad45a3e5bf1e40" }));
+  initData.data = initData.data.map((obj) => {
+    // Add default geometry if missing
+    if (!obj.geometry) {
+      obj.geometry = {
+        type: "Point",
+        coordinates: [0, 0] // Default coordinates
+      };
+    }
+    return obj;
+  });
   await Listing.insertMany(initData.data);
   console.log("data was initialized");
 };

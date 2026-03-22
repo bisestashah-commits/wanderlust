@@ -37,18 +37,16 @@ module.exports.showListing = async (req, res) => {
 //Create Route
 module.exports.createListing = async (req, res, next) => {
   let response = await geocodingClient.forwardGeocode({
-  query: req.body.listing.location,
-  limit: 1,
-})
-.send();
+    query: req.body.listing.location,
+    limit: 1,
+  }).send();
 
+  let url = req.file.secure_url;
+  let filename = req.file.public_id;
 
-  let url = req.file.path;
-  let filename = req.file.filename;
   const newListing = new Listing(req.body.listing);
   newListing.owner = req.user._id;
-  newListing.image = {url, filename};
-
+  newListing.image = { url, filename };
   newListing.geometry = response.body.features[0].geometry;
 
   let saveListing = await newListing.save();
@@ -77,8 +75,8 @@ module.exports.updateListing = async (req, res) => {
   let listing = await Listing.findByIdAndUpdate(id, { ...req.body.listing });
 
   if(typeof req.file !== "undefined"){
-  let url = req.file.path;
-  let filename = req.file.filename;
+  let url = req.file.secure_url;
+  let filename = req.file.public_id;
   listing.image = {url, filename};
   await listing.save();
   }
