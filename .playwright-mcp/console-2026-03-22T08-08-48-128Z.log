@@ -1,6 +1,0 @@
-[    3552ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://s413370795.t.eloqua.com/visitor/v200/svrGP?pps=3&siteid=413370795&ref2=elqNone&tzo=-600&ms=490&optin=disabled:0
-[    3553ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://s413370795.t.eloqua.com/visitor/v200/svrGP?pps=70&siteid=413370795&ms=490:0
-[    5781ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://auth.mongodb.com/api/v1/sessions/me:0
-[   42053ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://s413370795.t.eloqua.com/visitor/v200/svrGP?pps=3&siteid=413370795&ref2=elqNone&tzo=-600&ms=428&optin=disabled:0
-[   42323ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://auth.mongodb.com/api/v1/sessions/me:0
-[   42339ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://s413370795.t.eloqua.com/visitor/v200/svrGP?pps=70&siteid=413370795&ms=428:0
