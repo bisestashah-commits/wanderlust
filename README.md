@@ -267,7 +267,7 @@ For questions or issues, please:
 
 ## Author ✍️
 
-**Your Name** - [GitHub Profile](https://github.com/bisestashah-commits)
+**Bisesta Shah** - [GitHub Profile](https://github.com/bisestashah-commits)
 
 ---
 
